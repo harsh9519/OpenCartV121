@@ -1,0 +1,59 @@
+23:13:00.672 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\java eclipse selenium\OpenCartV121\src\test\java\testCases\grouping.xml
+
+23:18:36.969 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\java eclipse selenium\OpenCartV121\src\test\java\testCases\grouping.xml
+
+23:19:41.744 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\java eclipse selenium\OpenCartV121\src\test\java\testCases\grouping.xml
+
+23:19:46.351 [main] INFO  testCases.TC002_LoginTest - ******Starting TC002_Login******
+23:19:48.229 [main] INFO  testCases.TC002_LoginTest - ****Finished TC002******
+23:21:41.012 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\java eclipse selenium\OpenCartV121\src\test\java\testCases\grouping.xml
+
+23:21:45.532 [main] INFO  testCases.TC001_AccountRegistrationTest - *******8Starting TC001_AccountRegistrationTest *****
+23:21:45.769 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on My Account Link
+23:21:45.909 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+23:21:45.915 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details...
+23:21:55.959 [main] ERROR testCases.TC001_AccountRegistrationTest - Test Failed
+23:22:11.568 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\java eclipse selenium\OpenCartV121\src\test\java\testCases\grouping.xml
+
+23:22:17.768 [main] INFO  testCases.TC001_AccountRegistrationTest - *******8Starting TC001_AccountRegistrationTest *****
+23:22:18.008 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on My Account Link
+23:22:19.236 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+23:22:19.238 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details...
+23:22:21.579 [main] INFO  testCases.TC001_AccountRegistrationTest - Validation Expected Message...
+23:22:51.705 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\java eclipse selenium\OpenCartV121\src\test\java\testCases\grouping.xml
+
+23:23:47.439 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\java eclipse selenium\OpenCartV121\src\test\java\testCases\grouping.xml
+
+23:29:42.474 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\java eclipse selenium\OpenCartV121\src\test\java\testCases\grouping.xml
+
+01:19:53.844 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\java eclipse selenium\OpenCartV121\src\test\java\testCases\grouping.xml
+
+01:22:01.100 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\java eclipse selenium\OpenCartV121\src\test\java\testCases\grouping.xml
+
+01:24:35.159 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\java eclipse selenium\OpenCartV121\src\test\java\testCases\grouping.xml
+
+01:24:41.695 [main] INFO  testCases.TC002_LoginTest - ******Starting TC002_Login******
+01:24:43.397 [main] INFO  testCases.TC002_LoginTest - ****Finished TC002******
+00:19:03.480 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\java eclipse selenium\OpenCartV121\src\test\java\testCases\masters.xml
+
+00:19:22.952 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\java eclipse selenium\OpenCartV121\src\test\java\testCases\masters.xml
+
+23:03:13.223 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\java eclipse selenium\OpenCartV121\src\test\java\testCases\masters.xml
+
+23:04:26.216 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\java eclipse selenium\OpenCartV121\src\test\java\testCases\masters.xml
+
